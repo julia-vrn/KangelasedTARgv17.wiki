@@ -1,0 +1,2 @@
+https://dropmefiles.com/IP9Mb
+<a href="https://ibb.co/0nYSrvw"><img src="https://i.ibb.co/NFWPKb4/skills.png" alt="skills" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload img</a><br />
